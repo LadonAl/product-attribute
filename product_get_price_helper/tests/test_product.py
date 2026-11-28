@@ -22,7 +22,7 @@ class ProductCase(TransactionCase):
         )
         cls.tax_1 = cls.env["account.tax"].create(
             {
-                "name": "Tax inc demo",
+                "name": "Tax inc test",
                 "amount": 15.0,
                 "amount_type": "percent",
                 "type_tax_use": "sale",
@@ -32,7 +32,7 @@ class ProductCase(TransactionCase):
         )
         cls.tax_2 = cls.env["account.tax"].create(
             {
-                "name": "Tax exc demo",
+                "name": "Tax exc test",
                 "amount": 15.0,
                 "amount_type": "percent",
                 "type_tax_use": "sale",
