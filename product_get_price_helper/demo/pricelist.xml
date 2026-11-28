@@ -8,10 +8,10 @@
 
     <record id="item_1" model="product.pricelist.item">
         <field name="base">list_price</field>
-        <field name="percent_price" eval="20" />
+        <field name="price_discount" eval="20" />
         <field name="name">Default Business Pricelist Line</field>
         <field name="pricelist_id" ref="pricelist_1" />
-        <field name="compute_price">percentage</field>
+        <field name="compute_price">discount</field>
     </record>
 
     <!--

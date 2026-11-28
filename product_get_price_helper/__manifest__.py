@@ -3,9 +3,8 @@
 
 {
     "name": "Product Get Price Helper",
-    "summary": """
-        This module provides a helper function to compute product prices.""",
-    "version": "19.0.1.0.0",
+    "summary": "This module provides a helper function to compute product prices.",
+    "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "author": "ACSONE SA/NV,Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/product-attribute",

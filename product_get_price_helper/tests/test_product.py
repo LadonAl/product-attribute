@@ -60,8 +60,8 @@ class ProductCase(TransactionCase):
                     Command.create(
                         {
                             "base": "list_price",
-                            "compute_price": "percentage",
-                            "percent_price": 20.0,
+                            "compute_price": "discount",
+                            "price_discount": 20.0,
                         }
                     )
                 ],
@@ -112,8 +112,8 @@ class ProductCase(TransactionCase):
                 "product_id": self.variant.id,
                 "base": "list_price",
                 "applied_on": "0_product_variant",
-                "compute_price": "percentage",
-                "percent_price": 50,
+                "compute_price": "discount",
+                "price_discount": 50,
             }
         )
         self.variant.list_price = 423.4
@@ -220,8 +220,8 @@ class ProductCase(TransactionCase):
                 "name": "Discount on Product when Qty >= 10",
                 "pricelist_id": pricelist.id,
                 "base": "list_price",
-                "compute_price": "percentage",
-                "percent_price": "20",
+                "compute_price": "discount",
+                "price_discount": "20",
                 "applied_on": "0_product_variant",
                 "product_id": self.variant.id,
                 "min_quantity": 10.0,
@@ -344,8 +344,8 @@ class ProductCase(TransactionCase):
                     Command.create(
                         {
                             "base": "list_price",
-                            "compute_price": "percentage",
-                            "percent_price": 0.0,  # 0% discount → same price as list
+                            "compute_price": "discount",
+                            "price_discount": 0.0,  # 0% discount → same price as list
                         }
                     )
                 ],
