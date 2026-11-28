@@ -11,9 +11,9 @@ class TestProductCategoryNameTranslatable(BaseCommon):
         super().setUpClass()
         cls.categ_obj = cls.env["product.category"]
         cls.parent_categ = cls.categ_obj.create({"name": "Test Category"})
-        cls.lang_es = cls.env.ref("base.lang_es")
+        cls.lang_es = cls.quick_ref("base.lang_es")
         if not cls.lang_es.active:
-            cls.lang_es.toggle_active()
+            cls.lang_es.action_unarchive()
 
     def test_product_category_name_translatable(self):
         # Update translated name

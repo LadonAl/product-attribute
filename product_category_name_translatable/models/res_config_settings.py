@@ -8,7 +8,7 @@ class ResConfigSettings(models.TransientModel):
     _inherit = "res.config.settings"
 
     def _active_languages(self):
-        return self.env["res.lang"].search([]).ids
+        return self.env["res.lang"].search([]).ids  # pylint: disable=no-search-all
 
     def _default_language(self):
         lang_code = self.env["ir.default"]._get("res.partner", "lang")
@@ -33,5 +33,6 @@ class ResConfigSettings(models.TransientModel):
             and self.product_category_complete_name_lang_id.id != old_lang
         ):
             # Recompute complete names
-            self.env["product.category"].sudo().search([])._compute_complete_name()
+            categories = self.env["product.category"].sudo().search([])  # pylint: disable=no-search-all
+            categories._compute_complete_name()
         return res
